@@ -6,7 +6,7 @@ A one-page portfolio site for a freelance wedding and portrait photographer. Pla
 
 - `index.html` holds the page content.
 - `style.css` holds the styles.
-- `images/` holds the six portfolio photos (`portfolio-1.jpg` to `portfolio-6.jpg`).
+- `images/` holds the six portfolio photos.
 - `vercel.json` sets caching for the images.
 
 ## Deploy on Vercel
