@@ -100,9 +100,9 @@ figure {
 figure img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
   object-fit: contain;
-  background: #D5CEC3;
+  background: #F0EDE7;
 }
 
 figcaption {
