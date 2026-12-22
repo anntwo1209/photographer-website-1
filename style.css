@@ -100,8 +100,8 @@ figure {
 figure img {
   display: block;
   width: 100%;
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
   background: #D5CEC3;
 }
 
