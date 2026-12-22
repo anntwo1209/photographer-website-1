@@ -1,0 +1,160 @@
+:root {
+  --bg: #E7E3DC;
+  --ink: #2A2623;
+  --ink-soft: #51493F;
+  --ink-body: #3A332D;
+  --button-hover: #4A413A;
+  --link-hover: #6B4F3A;
+  --heading: "Young Serif", Georgia, serif;
+  --body: Figtree, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+main > section {
+  width: 100%;
+  max-width: 1120px;
+  padding-left: 24px;
+  padding-right: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2 {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 400;
+}
+
+h2 { font-size: 40px; line-height: 1.1; }
+
+/* Hero */
+.hero {
+  padding-top: 176px;
+  padding-bottom: 160px;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.hero h1 {
+  font-size: clamp(56px, 9vw, 112px);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.lede {
+  margin: 0;
+  max-width: 520px;
+  font-size: 22px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.cta {
+  display: inline-block;
+  padding: 18px 36px;
+  background: var(--ink);
+  color: #F4F1EC;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 999px;
+}
+.cta:hover { background: var(--button-hover); }
+
+/* Portfolio */
+.work {
+  padding-bottom: 160px;
+  gap: 56px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 32px;
+}
+
+figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: #D5CEC3;
+}
+
+figcaption {
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+/* About and contact */
+.about { padding-bottom: 176px; gap: 28px; }
+.contact { padding-bottom: 176px; gap: 28px; }
+
+.about p,
+.contact p {
+  margin: 0;
+  max-width: 560px;
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--ink-body);
+}
+
+.contact p { max-width: 520px; }
+
+.mail {
+  align-self: flex-start;
+  font-family: var(--heading);
+  font-size: clamp(26px, 4.4vw, 48px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+.mail:hover { color: var(--link-hover); }
+
+.cta:focus-visible,
+.mail:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+
+/* Small screens keep three columns, with tighter spacing */
+@media (max-width: 760px) {
+  .hero { padding-top: 112px; padding-bottom: 96px; }
+  .work { padding-bottom: 104px; gap: 40px; }
+  .about, .contact { padding-bottom: 112px; }
+  h2 { font-size: 32px; }
+  .grid { gap: 20px 10px; }
+  figcaption { font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
